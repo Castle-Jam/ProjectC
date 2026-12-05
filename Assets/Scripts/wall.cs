@@ -28,6 +28,8 @@ public class wall : MonoBehaviour
         yield return new WaitForSeconds(delay);
         _source.Play();
         GetComponent<SpriteRenderer>().enabled = false;
+        GetComponent<Collider2D>().enabled = false;
+
     }
 
 }
