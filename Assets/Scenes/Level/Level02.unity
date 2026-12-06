@@ -370,10 +370,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1552423311043780132, guid: ad8bc421eb13893cd849df9cc054ff2a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -17.57
-      objectReference: {fileID: 0}
-    - target: {fileID: 1552423311043780132, guid: ad8bc421eb13893cd849df9cc054ff2a, type: 3}
-      propertyPath: m_LocalPosition.y
       value: -20.3
       objectReference: {fileID: 0}
     - target: {fileID: 1552423311043780132, guid: ad8bc421eb13893cd849df9cc054ff2a, type: 3}
@@ -506,7 +502,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -812,7 +808,7 @@ MonoBehaviour:
     version: 2
     RefIds:
     - rid: -2
-      type: {class: '', ns: '', asm: ''}
+      type: {class: , ns: , asm: }
     - rid: 2799259951970386000
       type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
